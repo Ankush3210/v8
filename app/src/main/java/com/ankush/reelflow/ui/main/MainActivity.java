@@ -83,7 +83,7 @@ public class MainActivity extends AppCompatActivity {
 
     private DrawerLayout drawerLayout;
     private FrameLayout rootContainer, frontBrowserScreen, playerScreen;
-    private LinearLayout loadingOverlay, emptyView, audioModeBanner;
+    private LinearLayout folderVideosScreen, loadingOverlay, emptyView, audioModeBanner;
     private ImageView ivCustomWallpaper;
     private View wallpaperDimLayer;
     private EditText etFrontSearch;
